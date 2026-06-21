@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Finish short film script - Act 2",
+        "description": "Rework the heist reveal scene and tighten the Sri-Ruban backstory thread.",
+        "due_date": "2026-06-18",
+        "category": "Important",
+        "priority": "High",
+        "completed": false,
+        "created_at": "2026-06-10 09:15:00"
+    },
+    {
+        "id": 2,
+        "title": "Submit assignment - Data Structures",
+        "description": "Complete the linked list implementation and submit on the portal.",
+        "due_date": "2026-06-25",
+        "category": "Study",
+        "priority": "Medium",
+        "completed": false,
+        "created_at": "2026-06-15 14:30:00"
+    },
+    {
+        "id": 3,
+        "title": "Buy groceries",
+        "description": "Milk, eggs, vegetables, and snacks for the week.",
+        "due_date": "2026-06-22",
+        "category": "Personal",
+        "priority": "Low",
+        "completed": false,
+        "created_at": "2026-06-19 18:00:00"
+    },
+    {
+        "id": 4,
+        "title": "Share hostel project meeting notes",
+        "description": "Send the recap and action items to the team group.",
+        "due_date": "2026-06-15",
+        "category": "Work",
+        "priority": "Medium",
+        "completed": true,
+        "created_at": "2026-06-12 11:00:00"
+    }
+]
